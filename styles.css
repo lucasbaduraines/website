@@ -1,0 +1,55 @@
+@font-face {
+    font-family: monocode;
+    src: url(monocode.ttf);
+}
+
+:root {
+    --barWidth: min(40vw,250px);
+}
+
+body {
+    font-family: monospace;
+    background-color: white;
+}
+
+sidebar {
+    position: fixed;
+    width: var(--barWidth);
+    background: black;
+    margin: -10px;
+    padding-bottom: 120vh;
+
+    
+}
+
+logo {
+    font-family: monocode;
+    font-size: min(16vw,100px);
+    position: absolute;
+    color: black;
+    background-color: white;
+    margin: min(5.5vw,35px);
+    margin-top: 100px;
+    
+
+    
+}
+
+logotext {
+    font-size: min(5vw,35px);
+    position: absolute;
+    color: black;
+    background-color: white;
+    margin: 10px
+ 
+}
+
+content {
+    position: absolute;    
+    left: var(--barWidth);
+    width: calc(99vw - var(--barWidth));
+}
+
+content * {
+    text-align: center;
+}
